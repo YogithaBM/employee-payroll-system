@@ -36,10 +36,10 @@ public class PayrollService {
     public void findHighSalaryEmployees(Employee[] employees){
         for(Employee employee:employees){
             if(employee.getSalary()>=50000){
-                System.out.println(employee.getName());
+                System.out.println("Rich Employee : "+employee.getName());
             }
             else{
-                System.out.println("Ask ur CEO to increase SALARY");
+                System.out.println("Ask ur CEO to increase SALARY : "+employee.getName());
             }
         }
     }
