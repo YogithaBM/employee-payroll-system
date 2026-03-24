@@ -7,21 +7,23 @@ public class PayrollService {
     public static final String COMPANY_NAME ="TechCorp Pvt Ltd";
 
     public void printEmployeeDetails(Employee employee){
-        System.out.println("ID : "+employee.getEmpId());
-        System.out.println("Name : "+employee.getName());
-        System.out.println("Designation Type : "+employee.getDesignation());
-        System.out.println("Salary : "+employee.getSalary());
-        System.out.println("Bonus : "+employee.getBonus());
+        System.out.println("Employee Details");
+        System.out.println("  ID : "+employee.getEmpId());
+        System.out.println("  Name : "+employee.getName());
+        System.out.println("  Designation Type : "+employee.getDesignation());
+        System.out.println("  Salary : "+employee.getSalary());
+        System.out.println("  Bonus : "+employee.getBonus());
 
     }
 
     public void printDepartmentDetails(Department department){
-        System.out.println("ID : "+department.getDeptId());
-        System.out.println("Name : "+department.getDeptName());
-        System.out.println("Department Type : "+department.getDeptType());
-        System.out.println("Employee List");
+        System.out.println("Department Details");
+        System.out.println("  ID : "+department.getDeptId());
+        System.out.println("  Name : "+department.getDeptName());
+        System.out.println("  Department Type : "+department.getDeptType());
+        System.out.println("  Employee List");
         for(Employee employee:department.getEmployees()){
-            System.out.println(employee.getName());
+            System.out.println("    "+employee.getName());
         }
     }
 

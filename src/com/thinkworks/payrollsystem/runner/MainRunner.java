@@ -6,8 +6,11 @@ import com.thinkworks.payrollsystem.enums.DepartmentType;
 import com.thinkworks.payrollsystem.enums.Designation;
 import com.thinkworks.payrollsystem.service.PayrollService;
 
+import static com.thinkworks.payrollsystem.service.PayrollService.COMPANY_NAME;
+
 public class MainRunner {
     public static void main(String[] args) {
+        System.out.println(COMPANY_NAME);
 
         Employee employee1=new Employee(343,"Nicolus", Designation.INTERN,4532.67D,3743D);
         Employee employee2=new Employee(435,"Elsa",Designation.JUNIOR_DEVELOPER,7343D,4863);
@@ -26,16 +29,11 @@ public class MainRunner {
         Department[] departments={department1,department2,department3,department4,department5};
 
         PayrollService payrollService=new PayrollService();
+        payrollService.printEmployeeDetails(employee1);
+        System.out.println("   ");
 
-        for (Employee employee:employees){
-            payrollService.printEmployeeDetails(employee);
-            System.out.println("   ");
-        }
-
-        for(Department department:departments) {
-            payrollService.printDepartmentDetails(department);
-            System.out.println("   ");
-        }
+        payrollService.printDepartmentDetails(department1);
+        System.out.println("   ");
 
         payrollService.calculateTotalCompanySalary(departments);
         System.out.println("   ");
